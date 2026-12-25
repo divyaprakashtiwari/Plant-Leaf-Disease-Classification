@@ -1,0 +1,8 @@
+{
+  "model": "EfficientNetB0 transfer (ImageNet weights)",
+  "img_size": 224,
+  "confidence_threshold": 0.7,
+  "tensorflow": "2.22.0",
+  "test_accuracy": 0.9451,
+  "test_macro_f1": 0.9437
+}

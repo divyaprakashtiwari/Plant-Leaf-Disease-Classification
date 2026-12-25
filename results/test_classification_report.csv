@@ -1,0 +1,19 @@
+,precision,recall,f1-score,support
+Pepper bell Bacterial spot,0.9737,0.9933,0.9834,149.0
+Pepper bell healthy,0.9954,0.9864,0.9909,221.0
+Potato Early blight,0.974,1.0,0.9868,150.0
+Potato Late blight,0.9796,0.96,0.9697,150.0
+Potato healthy,0.8519,1.0,0.92,23.0
+Tomato Bacterial spot,0.9736,0.9248,0.9486,319.0
+Tomato Early blight,0.9297,0.7933,0.8561,150.0
+Tomato Late blight,0.9249,0.9443,0.9345,287.0
+Tomato Leaf Mold,0.9852,0.9301,0.9568,143.0
+Tomato Septoria leaf spot,0.9677,0.9023,0.9339,266.0
+Tomato Spider mites Two spotted spider mite,0.9317,0.9206,0.9261,252.0
+Tomato Target Spot,0.7398,0.9476,0.8309,210.0
+Tomato Tomato YellowLeaf Curl Virus,0.9957,0.9606,0.9778,482.0
+Tomato Tomato mosaic virus,0.9818,0.9643,0.973,56.0
+Tomato healthy,0.9405,0.9958,0.9673,238.0
+accuracy,0.9451,0.9451,0.9451,0.9451
+macro avg,0.943,0.9482,0.9437,3096.0
+weighted avg,0.9497,0.9451,0.9459,3096.0

@@ -1,0 +1,3 @@
+Model,val_accuracy,val_macro_F1,parameters
+Baseline CNN,0.6806,0.6552,243823
+EfficientNetB0 transfer,0.9432,0.94,4068786
